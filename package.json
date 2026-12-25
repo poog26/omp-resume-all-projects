@@ -1,0 +1,38 @@
+{
+	"name": "omp-resume-all-projects",
+	"version": "1.0.0",
+	"description": "Oh My Pi extension that opens the /resume session picker on All projects instead of the current folder.",
+	"keywords": ["omp-package", "oh-my-pi", "extension", "resume", "sessions"],
+	"author": "poog26 (https://github.com/poog26)",
+	"license": "MIT",
+	"homepage": "https://github.com/poog26/omp-resume-all-projects#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/poog26/omp-resume-all-projects.git"
+	},
+	"bugs": {
+		"url": "https://github.com/poog26/omp-resume-all-projects/issues"
+	},
+	"type": "module",
+	"files": ["src", "README.md", "LICENSE"],
+	"scripts": {
+		"test": "bun test",
+		"typecheck": "tsc --noEmit"
+	},
+	"peerDependencies": {
+		"@oh-my-pi/pi-coding-agent": ">=19.8.14"
+	},
+	"peerDependenciesMeta": {
+		"@oh-my-pi/pi-coding-agent": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@oh-my-pi/pi-coding-agent": "19.8.14",
+		"@types/bun": "latest",
+		"typescript": "^6.0.3"
+	},
+	"omp": {
+		"extensions": ["./src/index.ts"]
+	}
+}
